@@ -1,0 +1,7 @@
+.git
+.agents
+.codex
+tmp
+vendor
+node_modules
+frankenphp
